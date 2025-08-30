@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Twitter Home (Clone)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<div class="app">
+  <!-- Left sidebar -->
+  <aside class="left">
+    <div class="logo">
+      <i class="fa-brands fa-x-twitter"></i>
+    </div>
+    <nav class="menu">
+      <a class="item active"><i class="fa-solid fa-house"></i> <span>Home</span></a>
+      <a class="item"><i class="fa-solid fa-magnifying-glass"></i> <span>Explore</span></a>
+      <a class="item"><i class="fa-regular fa-bell"></i> <span>Notifications</span></a>
+      <a class="item"><i class="fa-regular fa-envelope"></i> <span>Messages</span></a>
+      <a class="item"><i class="fa-regular fa-bookmark"></i> <span>Bookmarks</span></a>
+      <a class="item"><i class="fa-regular fa-user"></i> <span>Profile</span></a>
+      <button class="tweet-btn">Post</button>
+    </nav>
+    <div class="me">
+      <img src="./assets/img1.jpg" alt="me"/>
+      <div class="who">
+        <strong>Yvonne Uwase</strong>
+        <small>@yvy_codes</small>
+      </div>
+      <i class="fa-solid fa-ellipsis"></i>
+    </div>
+  </aside>
+
+  <!-- Feed -->
+  <main class="feed">
+    <header class="feed-header">
+      <h1>Home</h1>
+      <i class="fa-regular fa-star"></i>
+    </header>
+
+    <section class="composer">
+      <img src="./assets/img1.jpg" alt="me"/>
+      <input placeholder="What is happening?!"/>
+      <div class="actions">
+        <div class="icons">
+          <i class="fa-regular fa-image"></i>
+          <i class="fa-regular fa-face-smile"></i>
+          <i class="fa-solid fa-chart-simple"></i>
+          <i class="fa-regular fa-calendar"></i>
+        </div>
+        <button class="tweet-small">Post</button>
+      </div>
+    </section>
+
+    <!-- A sample post card -->
+    <article class="tweet">
+      <img class="avatar" src="./assets/img2.jpeg" alt="avatar"/>
+      <div class="content">
+        <header>
+          <strong>Roxane</strong>
+          <span>@log_writer · 2h</span>
+          <i class="fa-solid fa-ellipsis"></i>
+        </header>
+        <p>Shipping my HTML/CSS assignment clone! ✨ #webdev #rwanda</p>
+        <img class="post-img" src="./assets/img3.jpeg" alt="post"/>
+        <footer class="tweet-actions">
+          <button><i class="fa-regular fa-comment"></i> 18</button>
+          <button><i class="fa-solid fa-retweet"></i> 6</button>
+          <button><i class="fa-regular fa-heart"></i> 120</button>
+          <button><i class="fa-solid fa-chart-simple"></i> 1,002</button>
+          <button><i class="fa-regular fa-bookmark"></i></button>
+          <button><i class="fa-solid fa-share"></i></button>
+        </footer>
+      </div>
+    </article>
+
+    <article class="tweet">
+      <img class="avatar" src="./assets/img4.jpg" alt="avatar"/>
+      <div class="content">
+        <header>
+          <strong>Kevin</strong>
+          <span>@theNetNinja · 5h</span>
+          <i class="fa-solid fa-ellipsis"></i>
+        </header>
+        <p>Pro tip: Keep your CSS tokens consistent — spacing, shadows, and radii.</p>
+        <footer class="tweet-actions">
+          <button><i class="fa-regular fa-comment"></i> 4</button>
+          <button><i class="fa-solid fa-retweet"></i> 3</button>
+          <button><i class="fa-regular fa-heart"></i> 22</button>
+          <button><i class="fa-solid fa-chart-simple"></i> 600</button>
+          <button><i class="fa-regular fa-bookmark"></i></button>
+          <button><i class="fa-solid fa-share"></i></button>
+        </footer>
+      </div>
+    </article>
+  </main>
+
+  <!-- Right sidebar -->
+  <aside class="right">
+    <div class="search">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input placeholder="Search"/>
+    </div>
+
+    <section class="card trends">
+      <h3>Trends for you</h3>
+      <a class="trend">
+        <small>Trending in Rwanda</small>
+        <strong>#WebDev</strong>
+        <small>12.3K posts</small>
+      </a>
+      <a class="trend">
+        <small>Technology · Trending</small>
+        <strong>CSS Grid</strong>
+        <small>3,184 posts</small>
+      </a>
+      <a class="trend">
+        <small>Music · Trending</small>
+        <strong>Afrobeats</strong>
+        <small>25.1K posts</small>
+      </a>
+      <button class="show-more">Show more</button>
+    </section>
+
+    <section class="card who-to-follow">
+      <h3>Who to follow</h3>
+      <div class="user">
+        <img src="./assets/img1.jpg" alt="pfp"/>
+        <div class="meta">
+          <strong>Yvonne Uwase</strong>
+          <small>@yvy_codes</small>
+        </div>
+        <button class="follow">Follow</button>
+      </div>
+      <div class="user">
+        <img src="./assets/img3.jpeg" alt="pfp"/>
+        <div class="meta">
+          <strong>Kevin Powell</strong>
+          <small>@kevinpowell</small>
+        </div>
+        <button class="follow">Follow</button>
+      </div>
+    </section>
+  </aside>
+</div>
+</body>
+</html>
